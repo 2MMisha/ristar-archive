@@ -221,7 +221,7 @@
                 const files = await response.json();
                 // Фильтруем только ZIP-файлы и sqlite
                 filesData = files
-                    .filter(file => file.name.toLowerCase().endsWith('.zip', 'sqlite'))
+                    .filter(file => file.name.toLowerCase().endsWith('.zip', '.sqlite'))
                     .map(file => ({
                         name: file.name,
                         download_url: file.download_url,
